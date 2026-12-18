@@ -67,7 +67,11 @@ def output_dir() -> Path:
 
 
 def main() -> None:
-    """Validate the text, write it out, and print it."""
+    """Validate the text, write it out, and print it.
+
+    Revision: the 1:8 concentrate and 1:2 dilution stay paired, so
+    the finished cup lands near drinking strength every time.
+    """
     text = validate(ENTRY)
     destination = output_dir()
     destination.mkdir(parents=True, exist_ok=True)
